@@ -1,0 +1,6 @@
+Your conversation Log:
+You: 
+AI: Hello! How can I assist you today?
+You: salut je m'appelle Jamil 
+AI: Bonjour Jamil ! Comment puis-je vous aider aujourd'hui ?
+End of conversation
